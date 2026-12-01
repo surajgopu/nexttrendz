@@ -1,0 +1,35 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Database
+*.sqlite3
+data/
+
+# React
+node_modules/
+dist/
+build/
+
+# Editor files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker practice project
+/docker-demo/
